@@ -81,7 +81,7 @@ $cart = new Cart($dbContext, $session_id, $userId);
                                     ?> 
                             </ul> 
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="/abbonemang">Abonnemang</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/abbonnemang">Abonnemang</a></li>
                         <?php
                         if($dbContext->getUsersDatabase()->getAuth()->isLoggedIn()){ ?>
                             <li class="nav-item"><a class="nav-link" href="/user/logout">Logout</a></li>

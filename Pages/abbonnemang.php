@@ -74,7 +74,7 @@ $plans = $subscriptionHelper->GetAllSubscriptionPlans();
                                     ?> 
                             </ul> 
                         </li>
-                        <li class="nav-item"><a class="nav-link" href="/abbonemang">Abonnemang</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/abbonnemang">Abonnemang</a></li>
                         <?php
                         if($dbContext->getUsersDatabase()->getAuth()->isLoggedIn()){ ?>
                             <li class="nav-item"><a class="nav-link" href="/user/logout">Logout</a></li>
@@ -140,8 +140,12 @@ $plans = $subscriptionHelper->GetAllSubscriptionPlans();
     <!-- Product actions-->
     <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
         <div class="text-center">
-            <a class="btn btn-outline-dark mt-auto" 
-            href="">SUBSCRIBE</a></div>
+            <form action="/abbonnemang-create-session" method="POST">
+                <!-- Add a hidden field with the lookup_key of your Price -->
+                <input type="hidden" name="priceId" value="<?php echo $prod->priceId; ?>" />
+                <button id="checkout-and-portal-button" type="submit">Subscribe</button>
+            </form>           
+                </div>
     </div>
 </div>
 </div>    
